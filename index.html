@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ROBOTIX | 산업용 로봇 전문 기업</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="header">
+  <div class="header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">R</span>
+      <span class="logo-text">ROBOT<em>IX</em></span>
+    </a>
+
+    <nav class="main-nav" id="main-nav">
+      <ul>
+        <li><a href="#about" class="nav-link">회사소개</a></li>
+        <li><a href="#products" class="nav-link">제품</a></li>
+        <li><a href="#news" class="nav-link">뉴스</a></li>
+        <li><a href="#contact" class="nav-link">연락처</a></li>
+      </ul>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 메인 슬라이드 -->
+  <section class="hero-slider" id="hero" aria-label="메인 배너">
+    <div class="slides">
+      <figure class="slide is-active">
+        <img src="img/imgslide/r-desk.jpg" alt="스마트 워크스페이스와 자동화 기술" loading="eager">
+        <figcaption class="slide-caption">
+          <h2>미래를 설계하는 로봇 기술</h2>
+          <p>ROBOTIX가 만드는 자동화의 새로운 기준</p>
+        </figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="img/imgslide/r-nature.jpg" alt="어떤 환경에서도 작동하는 로봇 솔루션">
+        <figcaption class="slide-caption">
+          <h2>어디서든, 언제나 안정적으로</h2>
+          <p>극한 환경까지 검증된 산업용 로봇</p>
+        </figcaption>
+      </figure>
+      <figure class="slide">
+        <img src="img/imgslide/r-night.jpg" alt="24시간 쉬지 않는 스마트 팩토리">
+        <figcaption class="slide-caption">
+          <h2>24시간 멈추지 않는 생산력</h2>
+          <p>AI 기반 스마트 팩토리 솔루션</p>
+        </figcaption>
+      </figure>
+    </div>
+
+    <button class="slide-arrow prev" id="prevSlide" aria-label="이전 슬라이드">&#10094;</button>
+    <button class="slide-arrow next" id="nextSlide" aria-label="다음 슬라이드">&#10095;</button>
+
+    <div class="slide-dots" id="slideDots" role="tablist" aria-label="슬라이드 선택"></div>
+  </section>
+
+  <!-- 회사연혁 -->
+  <section class="history" id="about">
+    <h2 class="section-title">Company History</h2>
+    <div class="timeline">
+      <div class="timeline-track"></div>
+
+      <div class="timeline-item top">
+        <div class="timeline-content"><span class="year">2000</span><p>로보틱스 회사 설립</p></div>
+      </div>
+      <div class="timeline-item bottom">
+        <div class="timeline-content"><span class="year">2003</span><p>연구개발센터 설립</p></div>
+      </div>
+      <div class="timeline-item top">
+        <div class="timeline-content"><span class="year">2005</span><p>첫 산업용 로봇 상용화</p></div>
+      </div>
+      <div class="timeline-item bottom">
+        <div class="timeline-content"><span class="year">2008</span><p>ISO 품질 인증 획득</p></div>
+      </div>
+      <div class="timeline-item top">
+        <div class="timeline-content"><span class="year">2010</span><p>산업용 로봇암 시리즈 출시</p></div>
+      </div>
+      <div class="timeline-item bottom">
+        <div class="timeline-content"><span class="year">2013</span><p>물류 자동화 로봇(AGV) 개발</p></div>
+      </div>
+      <div class="timeline-item top">
+        <div class="timeline-content"><span class="year">2015</span><p>글로벌 시장 진출 (20개국 수출)</p></div>
+      </div>
+      <div class="timeline-item bottom">
+        <div class="timeline-content"><span class="year">2018</span><p>서비스 로봇 사업부 신설</p></div>
+      </div>
+      <div class="timeline-item top">
+        <div class="timeline-content"><span class="year">2020</span><p>AI 비전 기술 통합</p></div>
+      </div>
+      <div class="timeline-item bottom">
+        <div class="timeline-content"><span class="year">2024</span><p>누적 판매 5,000대 달성</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 제품소개 -->
+  <section class="products" id="products">
+    <h2 class="section-title">Our Products</h2>
+    <div class="product-row">
+
+      <button class="product-card" data-modal="p1">
+        <img src="img/products/product1-arm.svg" alt="산업용 로봇암">
+        <span class="product-name">Industrial Arm X1</span>
+      </button>
+
+      <button class="product-card" data-modal="p2">
+        <img src="img/products/product2-agv.svg" alt="물류 자동화 로봇 AGV">
+        <span class="product-name">Smart AGV-200</span>
+      </button>
+
+      <button class="product-card" data-modal="p3">
+        <img src="img/products/product3-humanoid.svg" alt="휴머노이드 협동 로봇">
+        <span class="product-name">Humanoid H-3</span>
+      </button>
+
+      <button class="product-card" data-modal="p4">
+        <img src="img/products/product4-drone.svg" alt="산업용 점검 드론">
+        <span class="product-name">SkyEye Drone</span>
+      </button>
+
+      <button class="product-card" data-modal="p5">
+        <img src="img/products/product5-medical.svg" alt="의료 케어 로봇">
+        <span class="product-name">MediCare Bot</span>
+      </button>
+
+      <button class="product-card" data-modal="p6">
+        <img src="img/products/product6-service.svg" alt="매장용 서비스 로봇">
+        <span class="product-name">ServiceMate S1</span>
+      </button>
+
+    </div>
+  </section>
+
+  <!-- 뉴스 -->
+  <section class="news" id="news">
+    <h2 class="section-title">News</h2>
+    <div class="news-grid">
+      <article class="news-card">
+        <span class="news-date">2024.11.02</span>
+        <h3>ROBOTIX, 스마트 팩토리 솔루션 대상 수상</h3>
+        <p>국내 최대 로봇 박람회에서 AI 통합 자동화 솔루션으로 대상을 수상했습니다.</p>
+      </article>
+      <article class="news-card">
+        <span class="news-date">2024.08.15</span>
+        <h3>휴머노이드 H-3, 유럽 시장 출시</h3>
+        <p>협동 로봇 H-3 모델이 독일, 프랑스 등 유럽 5개국에 정식 출시되었습니다.</p>
+      </article>
+      <article class="news-card">
+        <span class="news-date">2024.03.20</span>
+        <h3>2024년 누적 판매 5,000대 돌파</h3>
+        <p>창립 이래 누적 판매량 5,000대를 돌파하며 새로운 이정표를 세웠습니다.</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<!-- 제품 상세 팝업 모달 -->
+<div class="modal-overlay" id="productModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="닫기">&times;</button>
+    <div class="modal-body">
+      <div class="modal-image">
+        <img id="modalImg" src="" alt="">
+      </div>
+      <div class="modal-info">
+        <h3 id="modalTitle"></h3>
+        <p id="modalDesc" class="modal-desc"></p>
+        <ul id="modalSpecs" class="modal-specs"></ul>
+        <a href="#contact" class="btn-contact" id="modalContactBtn">문의하기</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer" id="contact">
+  <div class="footer-inner">
+    <div class="footer-col footer-copyright">
+      <p>&copy; 2024 Robot Corp. All Rights Reserved.</p>
+    </div>
+    <div class="footer-col footer-address">
+      <p>서울특별시 강남구 테헤란로 123, ROBOTIX 빌딩</p>
+      <p>TEL. 02-1234-5678</p>
+    </div>
+    <div class="footer-col footer-sns">
+      <a href="#" aria-label="Facebook" class="sns-link">FB</a>
+      <a href="#" aria-label="Instagram" class="sns-link">IG</a>
+      <a href="#" aria-label="Youtube" class="sns-link">YT</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
